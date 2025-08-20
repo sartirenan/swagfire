@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Swag Fire - Produto</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Container da imagem para efeito zoom */
+        .produto-img-container {
+            position: relative;
+            display: inline-block;
+            overflow: hidden;
+            border-radius: 15px;
+            cursor: zoom-in;
+            margin: 20px 0;
+            box-shadow: 0 0 20px rgba(255,0,100,0.4); /* glow trap */
+        }
+
+        .produto-img {
+            width: 250px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.4s ease, filter 0.4s ease;
+            border-radius: 10px;
+        }
+
+        /* Efeito hover (zoom + brilho) */
+        .produto-img-container:hover .produto-img {
+            transform: scale(1.5);
+            filter: brightness(1.2);
+        }
+
+        .produto-img-container:hover {
+            box-shadow: 0 0 25px rgba(255, 0, 150, 0.7),
+                        0 0 40px rgba(0, 200, 255, 0.6);
+        }
+    </style>
+</head>
+<body>
+    <div class="background"></div>
+
+    <div class="container">
+        <h1 class="neon">SWAG FIRE</h1>
+        <h2>Camiseta Oversized Premium</h2>
+
+        <!-- Imagem com efeito zoom -->
+        <div class="produto-img-container">
+            <img src="camisa.webp" alt="Produto" class="produto-img">
+        </div>
+
+        <p class="descricao">
+            Camiseta oversized streetwear, tecido premium, caimento perfeito.  
+            Edição limitada da Swag Fire.
+        </p>
+
+        <p class="preco">R$ 129,90</p>
+
+        <div class="botoes">
+            <button class="btn-neon" onclick="comprarWhatsApp()">Comprar no WhatsApp</button>
+            <button class="btn-neon" onclick="comprarSite()">Comprar pelo Site (Pix)</button>
+        </div>
+
+        <!-- Seção Instagram -->
+        <div class="instagram">
+            <p>Siga a loja no Instagram:</p>
+            <a href="https://www.instagram.com/swagfirebr/" target="_blank">@swagfirebr</a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

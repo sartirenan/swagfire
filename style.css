@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&family=Roboto+Mono:wght@300;400&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Russo One', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #0a0a0a;
+    color: #fff;
+}
+
+/* Fundo animado */
+.background {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(270deg, #0a0a0a, #1a1a1a, #0a0a0a);
+    background-size: 600% 600%;
+    animation: gradientBG 20s ease infinite;
+    z-index: -1;
+}
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Container */
+.container {
+    max-width: 600px;
+    width: 90%;
+    background-color: rgba(17,17,17,0.95);
+    padding: 40px;
+    border: 2px solid #e63946;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(230, 57, 70, 0.8);
+}
+
+/* Neon fixo no título */
+.neon {
+    font-size: 4rem;
+    color: #e63946;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo */
+h2 {
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 30px;
+    font-family: 'Roboto Mono', monospace;
+}
+
+/* ===== Produto com efeito zoom trap ===== */
+.produto-img-container {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    border-radius: 12px;
+    cursor: zoom-in;
+    transition: box-shadow 0.4s ease;
+}
+
+.produto-img {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+/* Efeito hover (zoom + brilho + glow neon) */
+.produto-img-container:hover .produto-img {
+    transform: scale(1.5);
+    filter: brightness(1.2);
+}
+
+.produto-img-container:hover {
+    box-shadow: 0 0 25px rgba(255, 0, 150, 0.7),
+                0 0 40px rgba(0, 200, 255, 0.6);
+}
+
+/* Descrição */
+.descricao {
+    font-size: 1.2rem;
+    color: #cfcfcf;
+    margin-bottom: 20px;
+    font-family: 'Roboto Mono', monospace;
+    display: block;
+    text-align: center;
+}
+
+/* Preço */
+.preco {
+    font-size: 2.5rem;
+    font-weight: bold;
+    background: linear-gradient(90deg, #1dae03, #f87079);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 30px;
+}
+
+/* Botões neon */
+.btn-neon {
+    background-color: #e63946;
+    color: #fff;
+    border: none;
+    padding: 18px 30px;
+    margin: 10px;
+    font-size: 1.3rem;
+    font-family: 'Russo One', sans-serif;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 15px #e63946, 0 0 30px #ff4d5a;
+    animation: glow 1.5s infinite alternate;
+}
+
+.btn-neon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #e63946, 0 0 50px #ff4d5a;
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 15px #e63946, 0 0 30px #ff4d5a; }
+    100% { box-shadow: 0 0 25px #e63946, 0 0 50px #ff4d5a; }
+}
+
+/* Instagram embaixo */
+.instagram {
+    margin-top: 30px;
+    font-size: 1rem;
+    font-family: 'Roboto Mono', monospace;
+    text-align: center;
+}
+
+.instagram a {
+    color: #ff4d5a;
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow: 0 0 10px #e63946, 0 0 20px #ff4d5a;
+}
+
+.instagram a:hover {
+    text-decoration: underline;
+    color: #fff;
+}
